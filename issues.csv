@@ -1,0 +1,13 @@
+title,body,labels,milestone
+E1: Supabase migrations + seed,"Add 001_initial, 003_rls, seed.sql; run in Supabase SQL editor.","E1,backend,P1",M1
+E1: Replace mocks with React Query hooks,Wire use-hearings/use-alerts/use-matters; gate on env; empty state.,"E1,frontend,P1",M1
+E2: PWA manifest + icons + SW registration,Install vite-plugin-pwa; add manifest and icons; register SW.,"E2,frontend,P1",M1
+E2: Workbox service worker,Cache app shell; NetworkFirst for API; background sync 'hearings-sync'.,"E2,frontend,P1",M1
+E2: Dexie cache + hydrate,Create db.ts with hearingsCache/alertsCache/syncQueue; hydrate then revalidate.,"E2,frontend,P1",M1
+E3: Web Push subscribe UI,Add permission flow + POST subscription to webpush_subscriptions.,"E3,frontend,P1",M1
+E3: Ingest cause-lists (cron),"Edge function ingestCauseList (05:30 IST), idempotent upsert.","E3,backend,P1",M2
+E3: Send Web Push + outbox/DLQ,"Edge function sendWebPush, alerts_outbox, dlq_alerts; VAPID keys.","E3,backend,P0",M2
+E4: Prompt Registry seed,/prompts/registry.json + examples; helper registry.ts; CI eval stub.,"E4,ai,P2",M2
+E4: Vector client + embed stub,vector_client.ts (Qdrant/pgvector) + embed.ts stub; seed one doc.,"E4,ai,P2",M2
+E6: GST invoice PDF + CSV,"createInvoicePDF.ts (UPI/NEFT), CSV export, sample.","E6,billing,P2",M2
+E7: Audit logs + error reporting,"audit_logs table, minimal OTEL/error handler, breach workflow doc.","E7,security,P2",M2

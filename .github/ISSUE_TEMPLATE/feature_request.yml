@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest an idea
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: input
+    id: epic
+    attributes:
+      label: Epic
+      placeholder: E1 | E2 | E3 | E4 | E5 | E6 | E7
+  - type: textarea
+    id: value
+    attributes:
+      label: User value
+      description: Who benefits and how?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Bullet list of pass/fail criteria
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P0
+        - P1
+        - P2
+    validations:
+      required: true

@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a bug to help us improve
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear and concise description of the bug
+      placeholder: Steps to reproduce...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      render: bash
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: OS/Browser/Version
