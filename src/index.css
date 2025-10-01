@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Professional Legal Design System - India Court Alerts & Diary */
+    
+    /* Base colors - Clean, trustworthy judicial palette */
+    --background: 0 0% 100%;
+    --foreground: 220 20% 15%;
+
+    /* Card system */
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 15%;
+    --card-elevated: 0 0% 98%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 15%;
+
+    /* Primary - Judicial blue (inspired by SC of India) */
+    --primary: 215 75% 35%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 215 70% 45%;
+    --primary-dark: 215 80% 25%;
+
+    /* Secondary - Professional gray-blue */
+    --secondary: 215 15% 92%;
+    --secondary-foreground: 220 20% 20%;
+
+    /* Muted - Subtle backgrounds */
+    --muted: 215 10% 95%;
+    --muted-foreground: 215 12% 45%;
+
+    /* Accent - Alert/Action color */
+    --accent: 25 90% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Status colors */
+    --success: 145 65% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 40 95% 50%;
+    --warning-foreground: 220 20% 15%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 215 15% 88%;
+    --input: 215 15% 88%;
+    --ring: 215 75% 35%;
+
+    /* Radius for professional feel */
+    --radius: 0.5rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 220 15% 25%;
+    --sidebar-primary: 215 75% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 15% 94%;
+    --sidebar-accent-foreground: 220 20% 20%;
+    --sidebar-border: 215 15% 90%;
+    --sidebar-ring: 215 75% 35%;
+
+    /* Shadows for depth */
+    --shadow-sm: 0 1px 2px 0 hsl(220 20% 15% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(220 20% 15% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(220 20% 15% / 0.1);
+
+    /* Transitions */
+    --transition-smooth: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    /* Dark mode - for late-night case prep */
+    --background: 220 25% 8%;
+    --foreground: 215 15% 92%;
+
+    --card: 220 23% 11%;
+    --card-foreground: 215 15% 92%;
+    --card-elevated: 220 23% 13%;
+
+    --popover: 220 25% 10%;
+    --popover-foreground: 215 15% 92%;
+
+    --primary: 215 80% 55%;
+    --primary-foreground: 220 25% 8%;
+    --primary-light: 215 75% 65%;
+    --primary-dark: 215 85% 45%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 215 15% 92%;
+
+    --muted: 220 20% 15%;
+    --muted-foreground: 215 12% 60%;
+
+    --accent: 25 90% 55%;
+    --accent-foreground: 220 25% 8%;
+
+    --success: 145 60% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 40 90% 55%;
+    --warning-foreground: 220 25% 8%;
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 215 80% 55%;
+
+    --sidebar-background: 220 23% 10%;
+    --sidebar-foreground: 215 15% 85%;
+    --sidebar-primary: 215 80% 55%;
+    --sidebar-primary-foreground: 220 25% 8%;
+    --sidebar-accent: 220 20% 15%;
+    --sidebar-accent-foreground: 215 15% 92%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 215 80% 55%;
+
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
